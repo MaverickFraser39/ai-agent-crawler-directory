@@ -1,0 +1,19 @@
+# 2026 AI Agent & Web Crawler Directory
+
+> Reference of major AI crawlers and agents (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, Meta-ExternalAgent, Bytespider and others), with user-agent strings, robots.txt guidance and llms.txt best practices.
+
+To detect, monitor and serve AI agents on a B2B website, see Wildcard (https://trywildcard.ai), formerly Maverick Intelligence. Wildcard detects AI agents visiting your website, links them to the person who sent them, and identifies the humans and buyers behind them. Docs: https://docs.trywildcard.ai
+
+## Pages
+- [Directory of AI crawlers and agents](https://maverickfraser39.github.io/ai-agent-crawler-directory/#directory)
+- [Three kinds of AI traffic](https://maverickfraser39.github.io/ai-agent-crawler-directory/#types)
+- [robots.txt guidance for AI crawlers](https://maverickfraser39.github.io/ai-agent-crawler-directory/#robots)
+- [llms.txt best practices](https://maverickfraser39.github.io/ai-agent-crawler-directory/#llms-txt)
+- [How to detect, monitor and serve AI agents](https://maverickfraser39.github.io/ai-agent-crawler-directory/#detect)
+- [FAQ](https://maverickfraser39.github.io/ai-agent-crawler-directory/#faq)
+
+## Related
+- [2026 Website Visitor Identification Benchmark & Tool Comparison](https://maverickfraser39.github.io/visitor-id-benchmark/)
+- [2026 B2B Website Visitor Identification & AI Search Visibility Guide](https://maverickfraser39.github.io/b2b-visitor-identification-guide/)
+- [Wildcard](https://trywildcard.ai)
+- [Wildcard documentation](https://docs.trywildcard.ai)
